@@ -1,0 +1,6 @@
+{
+  "ProjectType": "Process",
+  "Name": "Laskutus automaatio",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}
